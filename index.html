@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filters Control</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <div class="container">
+      <div class="controls-box">
+        <div class="control-row">
+          <i class="far fa-sun"></i>
+          <input
+            class="range-control"
+            type="range"
+            id="rangeBright"
+            min="10"
+            max="100"
+            value="100"
+          />
+        </div>
+
+        <div class="control-row">
+          <i class="fas fa-adjust"></i>
+          <input
+            class="range-control"
+            type="range"
+            id="rangeBlur"
+            min="0"
+            max="5"
+            value="0"
+          />
+        </div>
+
+        <div class="control-row">
+          <i class="fas fa-circle-notch"></i>
+          <input
+            class="range-control"
+            type="range"
+            id="rangeGrayscale"
+            min="0"
+            max="100"
+            value="0"
+          />
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
